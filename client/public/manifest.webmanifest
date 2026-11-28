@@ -1,0 +1,22 @@
+{
+  "name": "LumaAI — Photo Editor",
+  "short_name": "LumaAI",
+  "description": "Non-destructive RAW and JPEG photo editor and library with AI assistance. Runs in your browser; works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#141414",
+  "theme_color": "#1c1c1c",
+  "categories": ["photo", "productivity"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "file_handlers": [
+    { "action": "./", "accept": { "image/*": [".jpg", ".jpeg", ".png", ".webp", ".avif", ".heic", ".dng", ".cr2", ".cr3", ".nef", ".arw", ".raf", ".orf", ".rw2"] } }
+  ]
+}
